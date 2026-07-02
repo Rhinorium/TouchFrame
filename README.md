@@ -2,16 +2,11 @@
 
 TouchFrame is a macOS touchpad gesture utility for controlling windows from the title bar.
 
-## Unsigned Local Build
+## Install
 
-To create an unsigned DMG for testing:
-
-```sh
-./scripts/package_unsigned.sh
-```
-
-The generated file will be:
+To install the app and test it for yourself:
 
 ```txt
-dist/TouchFrame-unsigned.dmg
+Download the latest .dmg file at release and drag the .app to your Application folder
 ```
+Minimum OS requirement: MacOS 26.0 +
